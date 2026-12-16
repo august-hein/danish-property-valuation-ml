@@ -1,0 +1,18 @@
+# Data is not distributed with this repository (see README)
+data/*
+!data/README.md
+*.csv
+*.json
+
+# Secrets
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+__MACOSX/
